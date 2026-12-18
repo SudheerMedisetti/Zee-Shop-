@@ -1,0 +1,769 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Zee-Shop | Online Shopping</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER SECTION -->
+    <header class="header">
+
+        <div class="logo">
+            Zee-Shop<span>.</span>
+        </div>
+
+        <div class="search-box">
+            <input
+                type="text"
+                placeholder="Search for products..."
+            >
+            <button>Search</button>
+        </div>
+
+        <div class="header-actions">
+
+            <button class="account-btn" id="header-account-btn">
+    Account
+</button>
+
+            <button class="cart-btn" id="header-cart-btn">
+                🛒 Cart (<span id="cart-count">0</span>)
+            </button>
+            <button id="header-wishlist-btn" class="header-wishlist-btn">
+    ❤️ Wishlist (<span id="wishlist-count">0</span>)
+</button>
+<!-- ORDER HISTORY BUTTON -->
+<button id="header-orders-btn" class="header-orders-btn">
+    My Orders
+</button>
+
+        </div>
+
+    </header>
+
+
+    <!-- NAVIGATION SECTION -->
+    <nav class="navbar">
+
+        <a href="#">Home</a>
+        <a href="#">Categories</a>
+        <a href="#">Today's Deals</a>
+        <a href="#">New Arrivals</a>
+        <a href="#">Contact</a>
+        <a href="#about-section">About Us</a>
+
+    </nav>
+
+
+    <!-- HERO BANNER SECTION -->
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <p class="hero-tag">WELCOME TO ZEE-SHOP</p>
+
+            <h1>
+                Discover the Best Deals for You!
+            </h1>
+
+            <p class="hero-description">
+                Explore amazing products at exciting prices.
+                Your next favourite purchase is just
+                a click away.
+            </p>
+
+            <button class="shop-btn">
+                Shop Now →
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- PRODUCT CATEGORIES SECTION -->
+    <section class="categories-section">
+
+        <div class="section-heading">
+
+            <h2>Shop By Categories</h2>
+
+            <p>Explore our wide range of products</p>
+
+        </div>
+
+        <div class="categories-container">
+
+            <!-- CATEGORY 1 -->
+            <div class="category-card" data-category="Electronics">
+
+                <img
+                    src="https://placehold.co/150x150/e8e0ff/4930a0?text=Electronics"
+                    alt="Electronics"
+                >
+
+                <h3>Electronics</h3>
+
+            </div>
+
+
+            <!-- CATEGORY 2 -->
+            <div class="category-card" data-category="Fashion">
+
+                <img
+                    src="https://placehold.co/150x150/ffe8ee/9b3155?text=Fashion"
+                    alt="Fashion"
+                >
+
+                <h3>Fashion</h3>
+
+            </div>
+
+
+            <!-- CATEGORY 3 -->
+            <div class="category-card" data-category="Footwear">
+
+                <img
+                    src="https://placehold.co/150x150/e0f2fe/17618c?text=Footwear"
+                    alt="Footwear"
+                >
+
+                <h3>Footwear</h3>
+
+            </div>
+
+
+            <!-- CATEGORY 4 -->
+            <div class="category-card" data-category="Home Appliances">
+
+                <img
+                    src="https://placehold.co/150x150/fef3c7/865a12?text=Home"
+                    alt="Home Appliances"
+                >
+
+                <h3>Home Appliances</h3>
+
+            </div>
+
+
+            <!-- CATEGORY 5 -->
+            <div class="category-card" data-category="Beauty">
+
+                <img
+                    src="https://placehold.co/150x150/fce7f3/9d2869?text=Beauty"
+                    alt="Beauty"
+                >
+
+                <h3>Beauty</h3>
+
+            </div>
+
+
+            <!-- CATEGORY 6 -->
+            <div class="category-card" data-category="Books">
+
+                <img
+                    src="https://placehold.co/150x150/dcfce7/236b42?text=Books"
+                    alt="Books"
+                >
+
+                <h3>Books</h3>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FEATURED PRODUCTS SECTION -->
+    <section class="products-section">
+
+        <div class="section-heading">
+
+            <h2>Featured Products</h2>
+
+            <p>Discover our handpicked products just for you</p>
+
+        </div>
+
+
+        <!-- PRODUCT SEARCH BAR -->
+        <div class="product-search">
+
+            <input
+                type="text"
+                id="product-search"
+                placeholder="Search products..."
+            >
+
+        </div>
+
+
+        <!-- PRODUCT SORTING -->
+        <div class="product-sorting">
+
+            <label for="sort-products">Sort By:</label>
+
+            <select id="sort-products">
+
+                <option value="default">Featured</option>
+
+                <option value="price-low">
+                    Price: Low to High
+                </option>
+
+                <option value="price-high">
+                    Price: High to Low
+                </option>
+
+                <option value="name-asc">
+                    Name: A to Z
+                </option>
+
+                <option value="name-desc">
+                    Name: Z to A
+                </option>
+
+            </select>
+
+        </div>
+
+
+        <!-- PRODUCTS CONTAINER -->
+        <div class="products-container">
+
+
+            <!-- PRODUCT 1 -->
+            <div class="product-card" data-category="Electronics">
+
+                <div class="discount-tag">25% OFF</div>
+
+                <img
+                    src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500"
+                    alt="Wireless Headphones"
+                >
+
+                <button class="wishlist-btn" aria-label="Add to wishlist">
+                    ♡
+                </button>
+
+                <div class="product-info">
+
+                    <h3 class="product-name">Wireless Headphones</h3>
+
+                    <p class="rating" id="rating-Wireless-Headphones">
+    No ratings yet
+</p>
+
+                    <p class="price">
+                        ₹1,499
+                        <span>₹1,999</span>
+                    </p>
+                    <p class="stock-info" data-stock="20">
+    Available Stock: 20
+</p>
+
+                    <button
+                        class="add-cart-btn"
+                        data-name="Wireless Headphones"
+                        data-price="1499"
+                    >
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- PRODUCT 2 -->
+            <div class="product-card" data-category="Electronics">
+
+                <div class="discount-tag">20% OFF</div>
+
+                <img
+                    src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=500"
+                    alt="Smart Watch"
+                >
+
+                <button class="wishlist-btn" aria-label="Add to wishlist">
+                    ♡
+                </button>
+
+                <div class="product-info">
+
+                    <h3 class="product-name">Smart Watch</h3>
+
+                    <p class="rating" id="rating-Smart-Watch">
+    No ratings yet
+</p>
+                    <p class="price">
+                        ₹2,499
+                        <span>₹3,099</span>
+                    </p>
+                    <p class="stock-info" data-stock="15">
+    Available Stock: 15
+</p>
+
+                    <button
+                        class="add-cart-btn"
+                        data-name="Smart Watch"
+                        data-price="2499"
+                    >
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- PRODUCT 3 -->
+            <div class="product-card" data-category="Footwear">
+
+                <div class="discount-tag">30% OFF</div>
+
+                <img
+                    src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500"
+                    alt="Running Shoes"
+                >
+
+                <button class="wishlist-btn" aria-label="Add to wishlist">
+                    ♡
+                </button>
+
+                <div class="product-info">
+
+                    <h3 class="product-name">Running Shoes</h3>
+
+                    <p class="rating" id="rating-Running-Shoes">
+    No ratings yet
+</p>
+
+                    <p class="price">
+                        ₹1,999
+                        <span>₹2,899</span>
+                    </p>
+                    <p class="stock-info" data-stock="25">
+    Available Stock: 25
+</p>
+
+                    <button
+                        class="add-cart-btn"
+                        data-name="Running Shoes"
+                        data-price="1999"
+                    >
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- PRODUCT 4 -->
+            <div class="product-card" data-category="Fashion">
+
+                <div class="discount-tag">15% OFF</div>
+
+                <img
+                    src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=500"
+                    alt="Travel Backpack"
+                >
+
+                <button class="wishlist-btn" aria-label="Add to wishlist">
+                    ♡
+                </button>
+
+                <div class="product-info">
+
+                    <h3 class="product-name">Travel Backpack</h3>
+
+                    <p class="rating" id="rating-Travel-Backpack">
+    No ratings yet
+</p>
+
+                    <p class="price">
+                        ₹999
+                        <span>₹1,199</span>
+                    </p>
+                    <p class="stock-info" data-stock="10">
+    Available Stock: 10
+</p>
+
+                    <button
+                        class="add-cart-btn"
+                        data-name="Travel Backpack"
+                        data-price="999"
+                    >
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+    <!-- CART AND WISHLIST SIDE-BY-SIDE LAYOUT -->
+    <div class="cart-wishlist-layout">
+
+
+        <!-- SHOPPING CART SECTION -->
+        <section class="cart-section" id="shopping-cart">
+
+            <div class="section-heading">
+
+                <h2>My Shopping Cart</h2>
+
+                <p>Review the products you have selected</p>
+
+            </div>
+
+
+            <!-- PRODUCTS WILL APPEAR HERE -->
+            <div id="cart-items">
+
+                <p class="empty-cart">
+                    Your cart is currently empty.
+                </p>
+
+            </div>
+
+
+            <!-- CART TOTAL -->
+            <div class="cart-total">
+
+                <h3>
+                    Total: ₹<span id="cart-total">0</span>
+                </h3>
+
+                <button id="clear-cart-btn">
+                    Clear Cart
+                </button>
+                <button id="checkout-btn" class="checkout-btn">
+    Proceed to Checkout →
+</button>
+
+            </div>
+<!-- STEP 51: CHECKOUT SECTION -->
+
+<section class="checkout-section" id="checkout-section">
+
+    <h2>Checkout</h2>
+
+    <form id="checkout-form">
+
+        <h3>Customer Details</h3>
+
+        <input
+            type="text"
+            id="customer-name"
+            placeholder="Enter your full name"
+            required
+        >
+
+        <input
+            type="email"
+            id="customer-email"
+            placeholder="Enter your email"
+            required
+        >
+
+        <input
+            type="tel"
+            id="customer-phone"
+            placeholder="Enter your phone number"
+            pattern="[0-9]{10}"
+            required
+        >
+        <!-- ORDER SUMMARY -->
+<h3>Order Summary</h3>
+
+<div id="checkout-order-summary">
+    <p>Your order items will appear here.</p>
+</div>
+<!-- STEP 61.1: COUPON CODE -->
+
+<div class="coupon-section">
+    <h3>Have a Coupon Code?</h3>
+
+    <input
+        type="text"
+        id="coupon-code"
+        placeholder="Enter coupon code"
+    >
+
+    <button type="button" id="apply-coupon-btn">
+        Apply Coupon
+    </button>
+
+    <p id="coupon-message"></p>
+</div>
+
+<p id="discount-amount">Discount: ₹0</p>
+
+<h3 id="checkout-total">Total: ₹0</h3>
+        <h3>Delivery Address</h3>
+
+        <textarea
+            id="customer-address"
+            placeholder="Enter your complete delivery address"
+            required
+        ></textarea>
+
+        <button type="submit" class="place-order-btn">
+            Place Order
+        </button>
+
+    </form>
+
+</section>
+
+        </section>
+        <!-- ORDER HISTORY SECTION -->
+         <!-- ACCOUNT SECTION -->
+<section class="account-section" id="account-section">
+
+    <h2>My Account</h2>
+
+   <div id="account-content">
+
+    <h3>Create Your Account</h3>
+
+    <form id="register-form">
+
+        <label for="customer-name">Your Name</label>
+        <input type="text" id="customer-name"
+               placeholder="Enter your name" required>
+
+        <label for="customer-email">Email Address</label>
+        <input type="email" id="customer-email"
+               placeholder="Enter your email" required>
+
+        <button type="submit">Register</button>
+
+    </form>
+
+</div>
+
+</section>
+<section class="order-history-section" id="order-history-section">
+
+    <h2>My Order History</h2>
+
+    <div id="order-history-list">
+        <p>No previous orders found.</p>
+    </div>
+
+</section>
+<!-- STEP 62.1: CONTACT US SECTION -->
+
+<section id="contact-section" class="contact-section">
+
+    <h2>Contact Us</h2>
+
+    <p>Have a question? We'd love to hear from you!</p>
+
+    <form id="contact-form">
+
+        <input
+            type="text"
+            id="contact-name"
+            placeholder="Enter your name"
+            required
+        >
+
+        <input
+            type="email"
+            id="contact-email"
+            placeholder="Enter your email"
+            required
+        >
+
+        <input
+            type="text"
+            id="contact-subject"
+            placeholder="Enter subject"
+            required
+        >
+
+        <textarea
+            id="contact-message"
+            placeholder="Write your message"
+            required
+        ></textarea>
+
+        <button type="submit">Send Message</button>
+
+    </form>
+
+</section>
+<!-- STEP 63.1: ABOUT US SECTION -->
+
+<section id="about-section" class="about-section">
+
+    <h2>About Zee-Shop</h2>
+
+    <p>
+        Welcome to Zee-Shop, your one-stop online shopping destination!
+    </p>
+
+    <p>
+        We offer quality products at affordable prices across
+        electronics, fashion, footwear, home appliances, beauty
+        and books.
+    </p>
+
+    <p>
+        Our mission is to make online shopping simple,
+        convenient and enjoyable for everyone.
+    </p>
+
+</section>
+
+
+        <!-- WISHLIST SECTION -->
+        <section class="wishlist-section" id="wishlist-section">
+
+            <h2>My Wishlist ❤️</h2>
+
+            <div class="wishlist-container" id="wishlist-container">
+
+                <p class="empty-wishlist">
+                    Your wishlist is currently empty.
+                </p>
+
+            </div>
+
+        </section>
+
+
+    </div>
+
+
+    <!-- PRODUCT DETAILS MODAL -->
+    <div class="product-modal" id="product-modal">
+
+        <div class="modal-content">
+
+            <!-- CLOSE BUTTON -->
+            <button class="close-modal" id="close-modal">
+                &times;
+            </button>
+
+
+            <!-- PRODUCT IMAGE -->
+            <img
+                src=""
+                alt="Product Image"
+                id="modal-image"
+            >
+
+
+            <!-- PRODUCT INFORMATION -->
+            <div class="modal-info">
+
+                <h2 id="modal-name">Product Name</h2>
+
+                <p class="modal-price" id="modal-price">
+                    ₹0
+                </p>
+
+                <p class="modal-description" id="modal-description">
+                    Product description will appear here.
+                </p>
+
+                <button id="modal-add-cart" class="add-cart-btn">
+                    Add to Cart
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    
+    <!-- PRODUCT REVIEWS SECTION -->
+<section class="reviews-section" id="reviews-section">
+
+    <h2>Customer Reviews</h2>
+
+   <div id="reviews-container">
+    <p>No reviews yet.</p>
+</div>
+
+<form id="review-form">
+
+    <h3>Write a Review</h3>
+
+    <label for="review-product">Select Product</label>
+
+    <select id="review-product" required>
+        <option value="">Choose a product</option>
+        <option value="Wireless Headphones">Wireless Headphones</option>
+        <option value="Smart Watch">Smart Watch</option>
+        <option value="Running Shoes">Running Shoes</option>
+        <option value="Travel Backpack">Travel Backpack</option>
+    </select>
+
+<!-- STAR RATING -->
+
+<label for="review-rating">Your Rating</label>
+
+<select id="review-rating" required>
+    <option value="">Choose rating</option>
+    <option value="5">⭐⭐⭐⭐⭐ - Excellent</option>
+    <option value="4">⭐⭐⭐⭐ - Very Good</option>
+    <option value="3">⭐⭐⭐ - Good</option>
+    <option value="2">⭐⭐ - Fair</option>
+    <option value="1">⭐ - Poor</option>
+</select>
+
+<!-- CUSTOMER NAME -->
+
+<label for="review-name">Your Name</label>
+
+<input
+    type="text"
+    id="review-name"
+    placeholder="Enter your name"
+    required
+>
+
+<!-- REVIEW MESSAGE -->
+
+<label for="review-message">Your Review</label>
+
+<textarea
+    id="review-message"
+    placeholder="Write your review here..."
+    rows="4"
+    required
+></textarea>
+
+<button type="submit">Submit Review</button>
+</form>
+<!-- JAVASCRIPT CONNECTION -->
+    <script src="script.js"></script>
+
+</section>
+
+</body>
+
+</html>
